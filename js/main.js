@@ -4,7 +4,7 @@
 window.__TAOBAI_STATIC__ = true;
 /* 本站有加密内容：前端据此才去取 /data/locked.json。
    没有加密内容时不注入这个标记，前端连请求都不发，省得控制台出现 404。 */
-window.__TAOBAI_VAULT__ = true;
+window.__TAOBAI_VAULT__ = false;
 /* 桃白簪花自然科技工作室 · 主站交互 */
 (function () {
   'use strict';

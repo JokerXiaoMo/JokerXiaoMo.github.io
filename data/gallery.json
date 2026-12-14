@@ -55,63 +55,7 @@
       "id": "pic_mu42grv3cc1931",
       "createdAt": "2026-09-16T12:18:06.735Z",
       "updatedAt": "2026-09-23T14:20:00.884Z"
-    },
-    {
-      "stack": "番小绯",
-      "tags": [
-        "加密"
-      ],
-      "width": 1067,
-      "height": 1600,
-      "order": 5,
-      "featured": false,
-      "id": "pic_mu0zxcmd10c180",
-      "createdAt": "2026-09-14T08:43:42.757Z",
-      "updatedAt": "2026-09-15T18:54:04.158Z",
-      "locked": true
-    },
-    {
-      "stack": "番小绯",
-      "tags": [
-        "加密"
-      ],
-      "width": 1067,
-      "height": 1600,
-      "order": 6,
-      "featured": false,
-      "id": "pic_mu0zxeup5c0c61",
-      "createdAt": "2026-09-14T08:43:45.649Z",
-      "updatedAt": "2026-09-15T18:54:04.163Z",
-      "locked": true
-    },
-    {
-      "stack": "番小绯",
-      "tags": [
-        "加密"
-      ],
-      "width": 1067,
-      "height": 1600,
-      "order": 7,
-      "featured": false,
-      "id": "pic_mu0zxhl09845c8",
-      "createdAt": "2026-09-14T08:43:49.188Z",
-      "updatedAt": "2026-09-15T18:54:04.168Z",
-      "locked": true
-    },
-    {
-      "stack": "番小绯",
-      "tags": [
-        "加密"
-      ],
-      "width": 1067,
-      "height": 1600,
-      "order": 8,
-      "featured": false,
-      "id": "pic_mu0zxklr6a3c6a",
-      "createdAt": "2026-09-14T08:43:53.103Z",
-      "updatedAt": "2026-09-15T18:54:04.171Z",
-      "locked": true
     }
   ],
-  "total": 8
+  "total": 4
 }

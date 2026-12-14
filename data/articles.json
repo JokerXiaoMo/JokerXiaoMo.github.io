@@ -17,22 +17,7 @@
       "id": "art_taobai_zanhua_20261212",
       "createdAt": "2026-12-12T01:05:00.000Z",
       "updatedAt": "2026-12-12T01:05:00.000Z"
-    },
-    {
-      "title": "科技☁️🪜",
-      "tags": [
-        "加密"
-      ],
-      "cover": "",
-      "author": "薛之谦",
-      "status": "published",
-      "pinned": false,
-      "publishedAt": "2026-09-15",
-      "id": "art_mu2xp15m4b3270",
-      "createdAt": "2026-09-15T17:16:47.770Z",
-      "updatedAt": "2026-09-16T12:11:04.115Z",
-      "locked": true
     }
   ],
-  "total": 2
+  "total": 1
 }
